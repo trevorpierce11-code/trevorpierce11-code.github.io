@@ -2,7 +2,7 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["TEAM_ID.com.trevorpierce.dishdeck"],
+        "appIDs": ["UZT6ZLZQJ4.com.trevorpierce.dishdeck"],
         "components": [
           { "/": "/dishdeck-site/invite*", "comment": "Invite links open DishDeck when it's installed." }
         ]
